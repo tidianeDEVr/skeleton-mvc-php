@@ -103,4 +103,4 @@ public function index(Request $request): void
 
 ## License
 
-MIT — see [licence.txt](licence.txt).
+MIT — see [LICENSE](LICENSE).
