@@ -1,13 +1,32 @@
 {
-    "name": "tidiane/exemple",
-    "authors": [{
-        "name": "Cheikh Tidiane Ndiaye",
-        "email": "cheikhtiindiaye@gmail.com"
-    }],
-
-    "autoload": {
-        "psr-4": { "ism\\": "." }
+    "name": "tidiane/skeleton-mvc-php",
+    "description": "A minimal, modern PHP MVC boilerplate with Eloquent ORM — small enough to read in an hour, safe enough to learn from.",
+    "type": "project",
+    "license": "MIT",
+    "keywords": ["mvc", "boilerplate", "skeleton", "eloquent", "starter"],
+    "authors": [
+        {
+            "name": "Cheikh Tidiane Ndiaye",
+            "email": "cheikhtiindiaye@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "illuminate/database": "^11.0",
+        "vlucas/phpdotenv": "^5.6"
     },
-
-    "require": {}
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "scripts": {
+        "serve": "php -S localhost:8000 -t public"
+    },
+    "config": {
+        "sort-packages": true
+    }
 }

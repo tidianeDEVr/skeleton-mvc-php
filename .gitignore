@@ -1,0 +1,6 @@
+/vendor/
+.env
+/public/uploads/
+.DS_Store
+composer.phar
+/database/database.sqlite
